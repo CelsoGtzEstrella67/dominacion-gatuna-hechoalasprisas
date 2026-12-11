@@ -1,0 +1,201 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0d1117;
+  color: #e6edf3;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+}
+
+.layout {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+.hero {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.badge {
+  display: inline-block;
+  background: #f59e0b22;
+  color: #fbbf24;
+  border: 1px solid #fbbf2455;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 4px;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.meta {
+  color: #8b949e;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.nav-guia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  border-top: 1px solid #30363d;
+  padding-top: 1.25rem;
+}
+
+.nav-guia a {
+  color: #58a6ff;
+  text-decoration: none;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.nav-guia a:hover {
+  border-color: #58a6ff;
+}
+
+.bloque {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.bloque h2 {
+  color: #fbbf24;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.bloque p {
+  color: #c9d1d9;
+}
+
+.tabla-wrapper {
+  overflow-x: auto;
+  margin-top: 1.25rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th, td {
+  text-align: left;
+  padding: 0.75rem;
+  border-bottom: 1px solid #30363d;
+}
+
+th {
+  color: #8b949e;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+.encabezado-seccion {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.encabezado-seccion h2 {
+  margin-bottom: 0;
+}
+
+.filtros {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.filtros button {
+  background: #0d1117;
+  color: #c9d1d9;
+  border: 1px solid #30363d;
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.filtros button.activo {
+  background: #fbbf24;
+  color: #0d1117;
+  border-color: #fbbf24;
+  font-weight: 700;
+}
+
+.grid-senales {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.tarjeta {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.tarjeta.critico {
+  border-left: 4px solid #f85149;
+}
+
+.tarjeta.alto {
+  border-left: 4px solid #fbbf24;
+}
+
+.etiqueta-nivel {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #8b949e;
+}
+
+.tarjeta h3 {
+  font-size: 1rem;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.tarjeta p {
+  font-size: 0.9rem;
+}
+
+.alerta-final {
+  border-color: #fbbf2466;
+}
+
+.footer {
+  text-align: center;
+  color: #8b949e;
+  font-size: 0.85rem;
+  margin-top: 2rem;
+}
